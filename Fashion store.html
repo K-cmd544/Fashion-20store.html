@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+body{
+    font-family: sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background: #2c7ae0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    margin: 0;
+    font-size: 32px;
+}
+section{
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px,1fr));
+}
+.product{
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+.product:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+.product img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.sale{
+    font-size: 18px;
+    font-weight: bold;
+    color: #b60606;
+}
+.price{
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c7ae0;
+}
+
+
+</style>
+    <title>Fashion.NOW</title>
+</head>
+<body>
+    <header><h1>Fashion.NOW</h1>
+    <p>Best price in JORDAN</p></header>
+    <section>
+        <h2>ITEMS</h2>
+            
+        
+        <div class="product">
+            <a href="product.html">
+            <img src="https://img.freepik.com/premium-vector/black-t-shirt-mockup_1318093-10961.jpg" alt="T-Shirts">
+        </a>
+            <h3>T-Shirts</h3>
+            <p class="SALES">25% SALES</p>
+            <p class="price">7.00JD</p>
+        </div>
+        <div class="product">
+            <img src="https://img.kwcdn.com/product/open/080674ca6e3444029e148291c083eacf-goods.jpeg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp" alt="shoes">
+            <h3>Shoes</h3>
+            <p class="sales">25% SALES</p>
+            <p class="price">10.0JD</p>
+        </div>
+        <div class="product">
+            <img src="https://media.wired.com/photos/611c5312798f0e2c853b702f/1:1/w_993,h_993,c_limit/Gear-Cargo-Pants-are-Back-1302952122.jpg" alt="Pants">
+            <h3>Pants</h3>
+            <p class="sales">25% SALES</p>
+            <p class="price">5.00JD</p>
+        </div>
+    </section>
+</body>
+</html>
